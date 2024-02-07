@@ -16,4 +16,5 @@ But is this a valid approach?  I've seen it done both ways, but without explanat
 I also see both `FileItem` and `FileItems` under `components`, but the latter isn't referenced anywhere.  I presume that's a placeholder for some future use.  But wouldn't the `.../list` path return a `FileItems` type?  I do see that `list` has a type of array with an `items` that references `FileItem`...?
 
 >> [TDUE21]: I think `FileItems` is obsolete, I just forgot to remove it :D
+
 > [TDUE21]: It was removed, just not committed :D
