@@ -7,7 +7,7 @@ I see [line 30](https://github.com/Tdue21/MapToolRestApiMockup/blob/31b1068b9f47
 
 But then [line 57](https://github.com/Tdue21/MapToolRestApiMockup/blob/31b1068b9f47aabd7fe31adf74486196d71cffc7/maptool.yaml#L57) uses `/data/{namespace}/{item}`.  Doesn't that mean that we can't have an item named `list`?
 
-> [TDUE21]: Good point. Maybe /data/{namespace}/items and /data/{namespace}/items/{item} instead.
+> [TDUE21]: Good point. Maybe `/data/{namespace}/items` and `/data/{namespace}/items/{item}` instead.
 
 Maybe it's better to add another layer?  We could use `/data/{namespace}/item/{item}` and that way there's no conflict.  This doesn't cause the user any grief if they accidentally name something that matches our reserved list.
 
